@@ -37,7 +37,7 @@ That's it! You should now be able to use Tempting in your project.
 You can create a new instance of Tempting by using the following code:
 
 ```php
-$temp = new Tempting_Engine($_folders, $_config);
+$temp = new Tempting\Tempting_Engine($_folders, $_config);
 ```
 
 As you can see, there are two parameters. The first one is an array of folders. If you have for example a directory named "templates" you could just insert `array(__DIR__.'/templates/')`.
