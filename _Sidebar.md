@@ -1,3 +1,4 @@
+# Navigation
 1. [Introduction](https://github.com/Chrisblue/Tempting/wiki)
 2. [Tags](https://github.com/Chrisblue/Tempting/wiki/Tags)
   * [Variables](https://github.com/Chrisblue/Tempting/wiki/Variables)
